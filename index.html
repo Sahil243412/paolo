@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Paolo Italian Style — Stile, Eleganza & Personalità a Bologna. Tagli di alta qualità, colore e trattamenti per uomo e donna.">
+    <title>Paolo Italian Style | Stile, Eleganza & Personalità</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@100..900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">PAOLO <span>ITALIAN STYLE</span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">Chi Siamo</a>
+                <a href="#services">Servizi</a>
+                <a href="#booking">Prenota</a>
+                <a href="#contact">Contatti</a>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero"
+        style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1600');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text fade-in">
+                <h1>Paolo Italian Style —<br>Stile, Eleganza & Personalità</h1>
+                <p>Tagli, colore e trattamenti capelli di alta qualità per uomo e donna.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn btn-outline">I nostri servizi</a>
+                    <a href="#booking" class="btn btn-primary">Prenota ora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Chi Siamo Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-info fade-in">
+                    <h2 class="section-title">Chi Siamo</h2>
+                    <p class="intro-text">Paolo Italian Style è un salone di parrucchieri professionale con sede a
+                        Bologna.</p>
+                    <p>Dove esperienza, creatività e cura del dettaglio si fondono per creare look unici e
+                        personalizzati. Il nostro team di esperti stylist si dedica a valorizzare i tuoi capelli,
+                        offrendo consulenze professionali e trattamenti su misura per ogni stile.</p>
+
+                    <div class="key-points">
+                        <div class="point">
+                            <i class="fas fa-cut"></i>
+                            <span>Tagli donna e uomo</span>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-palette"></i>
+                            <span>Colore e sfumature personalizzate</span>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-spa"></i>
+                            <span>Trattamenti e benessere capelli</span>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-magic"></i>
+                            <span>Acconciature per occasioni speciali</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image fade-in">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595152248441-c30f40d89851?q=80&w=800"
+                            alt="Paolo Italian Style Salon" id="aboutImg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Servizi Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Servizi</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-cut"></i></div>
+                    <h3>Taglio & Styling Personalizzato</h3>
+                    <p>Tagli moderni, classici e su misura.</p>
+                    <span class="price">Prezzi su richiesta</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tint"></i></div>
+                    <h3>Colore & Tecniche Avanzate</h3>
+                    <p>Colorazione professionale, balayage, riflessi, mèches.</p>
+                    <span class="price">Prezzi su richiesta</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Trattamenti Capelli</h3>
+                    <p>Trattamenti nutrienti, anticrespo, ristrutturanti e rinforzanti.</p>
+                    <span class="price">Prezzi su richiesta</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Look per Occasioni Speciali</h3>
+                    <p>Acconciature per matrimoni, eventi, servizi fotografici.</p>
+                    <span class="price">Prezzi su richiesta</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Prenotazione Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="booking-wrapper fade-in">
+                <h2 class="section-title">Prenota il tuo Appuntamento</h2>
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Nome completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Il tuo nome">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefono</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Il tuo numero">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="La tua email">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Servizio richiesto</label>
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>Seleziona un servizio</option>
+                                <option value="taglio">Taglio & Styling</option>
+                                <option value="colore">Colore & Tecniche</option>
+                                <option value="trattamenti">Trattamenti Capelli</option>
+                                <option value="occasioni">Occasioni Speciali</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date-time">Data & ora preferita</label>
+                            <input type="datetime-local" id="date-time" name="date-time" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Messaggio</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Eventuali note..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Invia prenotazione</button>
+                    <p class="form-note">Risponderemo quanto prima per confermare la tua richiesta.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contatti & Mappa Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <h2 class="section-title">Contatti</h2>
+                    <h3>Paolo Italian Style</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Via dell'Indipendenza, 12, 40121 Bologna (BO)</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+390511234567">051 1234567</a></p>
+                    <p><i class="fas fa-envelope"></i> <a
+                            href="mailto:info@paoloitalianstyle.it">info@paoloitalianstyle.it</a></p>
+
+                    <div class="opening-hours">
+                        <h4>Orari</h4>
+                        <ul>
+                            <li><span>Lun – Sab:</span> <span>09:30 – 19:30</span></li>
+                            <li><span>Domenica:</span> <span>Chiuso</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-wrapper fade-in">
+                    <h2 class="section-title">Dove siamo</h2>
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2846.12345!2d11.3426!3d44.5000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477fd498e858e39d%3A0x6739b8bc7e5c54c!2sVia%20dell&#39;Indipendenza%2C%2040121%20Bologna%20BO!5e0!3m2!1sit!2sit!4v1707900000000"
+                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                    <p class="map-note">Facilmente raggiungibile con mezzi pubblici e con parcheggi nelle vicinanze.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4>Paolo Italian Style</h4>
+                    <p>Via dell'Indipendenza, 12, Bologna</p>
+                    <p>Tel: 051 1234567 | info@paoloitalianstyle.it</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Paolo Italian Style. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
